@@ -1,0 +1,150 @@
+.threat-table-card {
+  min-height: 200px;
+}
+
+.table-count {
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  color: #94a3b8;
+}
+
+.table-empty {
+  padding: 40px;
+  text-align: center;
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.threat-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+}
+
+.threat-table thead tr {
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.threat-table th {
+  text-align: left;
+  padding: 10px 18px;
+  font-size: 11px;
+  font-weight: 600;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+  background: #f8fafc;
+}
+
+.table-row {
+  border-bottom: 1px solid #f1f5f9;
+  transition: background 0.15s;
+}
+
+.table-row:nth-child(even) {
+  background: #fafbfc;
+}
+
+.table-row:hover {
+  background: #f1f5f9;
+}
+
+.table-row:last-child {
+  border-bottom: none;
+}
+
+.threat-table td {
+  padding: 11px 18px;
+  vertical-align: middle;
+  color: #1e293b;
+}
+
+.ip-text {
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  color: #2563eb;
+  font-weight: 600;
+}
+
+.mono {
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  color: #1e293b;
+}
+
+.score-cell {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-width: 120px;
+}
+
+.score-value {
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  min-width: 36px;
+}
+
+.score-bar-bg {
+  flex: 1;
+  height: 6px;
+  background: #e2e8f0;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.score-bar-fill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.4s ease;
+}
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  padding: 3px 10px;
+  border-radius: 12px;
+  border: 1px solid;
+}
+
+.badge--safe {
+  color: #16a34a;
+  background: #f0fdf4;
+  border-color: #bbf7d0;
+}
+
+.badge--suspicious {
+  color: #d97706;
+  background: #fffbeb;
+  border-color: #fde68a;
+}
+
+.badge--malicious {
+  color: #dc2626;
+  background: #fef2f2;
+  border-color: #fecaca;
+}
+
+.reason-cell {
+  font-size: 13px;
+  color: #64748b;
+  max-width: 200px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.time-cell {
+  color: #64748b;
+  white-space: nowrap;
+}

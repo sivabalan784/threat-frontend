@@ -1,0 +1,68 @@
+.alerts-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.alert-count {
+  background: #dc2626;
+  color: white;
+  border-radius: 10px;
+  font-size: 11px;
+  font-weight: 700;
+  padding: 1px 8px;
+  font-family: 'Inter', sans-serif;
+}
+
+.alerts-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  overflow-y: auto;
+  max-height: 240px;
+}
+
+.alerts-empty {
+  padding: 40px 18px;
+  text-align: center;
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.alert-item {
+  padding: 12px 18px;
+  border-bottom: 1px solid #f1f5f9;
+  border-left: 3px solid transparent;
+}
+
+.alert-item:last-child {
+  border-bottom: none;
+}
+
+.alert-item--malicious {
+  border-left-color: #dc2626;
+  background: #fef2f2;
+}
+
+.alert-item--suspicious {
+  border-left-color: #f59e0b;
+  background: #fffbeb;
+}
+
+.alert-message {
+  font-size: 13px;
+  color: #1e293b;
+  line-height: 1.5;
+  margin-bottom: 3px;
+}
+
+.alert-reason {
+  font-size: 12px;
+  color: #64748b;
+  margin-bottom: 3px;
+}
+
+.alert-time {
+  font-family: 'Inter', sans-serif;
+  font-size: 11px;
+  color: #94a3b8;
+}

@@ -1,0 +1,67 @@
+.attackers-empty {
+  padding: 40px 18px;
+  text-align: center;
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.attackers-list {
+  padding: 8px 0;
+}
+
+.attacker-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 18px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.attacker-row:last-child {
+  border-bottom: none;
+}
+
+.attacker-rank {
+  font-family: 'Inter', sans-serif;
+  font-size: 12px;
+  color: #94a3b8;
+  min-width: 20px;
+  font-weight: 500;
+}
+
+.attacker-ip {
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  color: #2563eb;
+  font-weight: 600;
+  min-width: 130px;
+}
+
+.attacker-bar-wrap {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.attacker-bar-bg {
+  flex: 1;
+  height: 6px;
+  background: #e2e8f0;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.attacker-bar-fill {
+  height: 100%;
+  border-radius: 3px;
+  transition: width 0.4s ease;
+}
+
+.attacker-score {
+  font-family: 'Inter', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  min-width: 28px;
+  text-align: right;
+}
